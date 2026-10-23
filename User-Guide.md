@@ -22,7 +22,6 @@ Install the package `enigma2-plugin-extensions-tmdbcockpit` and restart Enigma2.
 |---|---|
 | `python3-requests` | talking to TMDB |
 | `python3-yt-dlp` | downloading trailers from YouTube (see [Trailers](#trailers)) |
-| `enigma2-plugin-systemskins-fontcockpit` | the fonts of the screens |
 
 ## Opening TMDBCockpit
 
