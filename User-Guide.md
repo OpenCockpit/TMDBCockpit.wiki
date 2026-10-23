@@ -75,6 +75,8 @@ The overview lists the results: movies, series and persons, each with its year. 
 
 ## Details of a movie or series
 
+![Overview](pic2.jpg)
+
 **OK** on a movie or series opens its details: cover and backdrop, the genres, the year, the countries, the rating and the number of votes, the runtime, the director, the author and the studios, and the German age rating (FSK) as a logo: 0, 6, 12, 16 or 18. The *0* logo is also shown when TMDB has no German rating for the entry. Below that are the tagline, the description, the cast, the crew and, for a series, the seasons. If TMDB has no description in your language, the English one is used.
 
 | Key | Action |
@@ -89,6 +91,8 @@ The overview lists the results: movies, series and persons, each with its year. 
 | **RED** | Close TMDBCockpit. |
 
 ## Crew and persons
+
+![Overview](pic3.jpg)
 
 **GREEN** or **OK** on the details opens the crew: the cast and the crew of the movie or series. **OK** or **GREEN** on a person opens their details: the birthday, the place of birth, the gender and other names, the popularity, the biography, and what the person is known for. **UP / DOWN / LEFT / RIGHT** scroll the text.
 
@@ -109,6 +113,8 @@ The trailer is not streamed: YouTube no longer allows that for a box. It is **do
 Only H.264 video is downloaded, because the hardware decoder of many receivers can't show the newer formats. Two settings influence the download: **YouTube trailer best resolution** and **YouTube trailer use Dash MP4** (see [Settings](#settings)).
 
 ## Saving descriptions and covers
+
+![Overview](pic4.jpg)
 
 When TMDBCockpit was opened from a movie list, **BLUE** (*more ...*) in the details (and in the seasons) offers to save what you see next to the recording:
 
